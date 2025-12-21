@@ -5,3 +5,10 @@ C:\Users\krsdm\csdev\PriceLevelGrid\obj\Debug\PriceLevelGrid.csproj.AssemblyRefe
 C:\Users\krsdm\csdev\PriceLevelGrid\obj\Debug\PriceLevelGrid.csproj.CoreCompileInputs.cache
 C:\Users\krsdm\csdev\PriceLevelGrid\obj\Debug\PriceLevelGrid.exe
 C:\Users\krsdm\csdev\PriceLevelGrid\obj\Debug\PriceLevelGrid.pdb
+C:\Users\krsdm\csdev\price-level-grid\bin\Debug\PriceLevelGrid.exe.config
+C:\Users\krsdm\csdev\price-level-grid\bin\Debug\PriceLevelGrid.exe
+C:\Users\krsdm\csdev\price-level-grid\bin\Debug\PriceLevelGrid.pdb
+C:\Users\krsdm\csdev\price-level-grid\obj\Debug\PriceLevelGrid.csproj.AssemblyReference.cache
+C:\Users\krsdm\csdev\price-level-grid\obj\Debug\PriceLevelGrid.csproj.CoreCompileInputs.cache
+C:\Users\krsdm\csdev\price-level-grid\obj\Debug\PriceLevelGrid.exe
+C:\Users\krsdm\csdev\price-level-grid\obj\Debug\PriceLevelGrid.pdb
